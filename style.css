@@ -1,0 +1,30 @@
+body {
+  background-image: url("bgrd.jpg");
+}
+
+h1 {
+  color: rgb(0, 0, 0);
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 100px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+p {
+  color: rgb(0, 0, 0);
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  font-size: 28px;
+  margin-top: 10px;
+  margin-bottom: 40px;
+}
+
+div {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  
+}
